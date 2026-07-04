@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novaryan Labs</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1a1a1a, #0f0f0f);
+      color: white;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin-top: 15px;
+      opacity: 0.75;
+      font-size: 18px;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 12px;
+      background: #7c3aed;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 30px;
+      border-radius: 16px;
+      max-width: 800px;
+      margin: auto;
+      margin-top: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      opacity: 0.5;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero">
+    <h1>Novaryan Labs</h1>
+    <p>Create a landing page for Novaryan Labs AI</p>
+    <button class="btn">Get Started</button>
+  </div>
+
+  <div class="section">
+    <h2>About</h2>
+    <div class="card">
+      <p>Novaryan Labs builds intelligent systems that turn ideas into real digital products.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Features</h2>
+    <div class="card">
+      <p>⚡ Fast • 🎨 Premium UI • 📱 Responsive • 🧠 AI Powered</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Launch Now</h2>
+    <div class="card">
+      <p>Turn your idea into a live website instantly.</p>
+      <button class="btn">Create</button>
+    </div>
+  </div>
+
+  <footer>
+    © Novaryan Labs • Novaryan AI Engine
+  </footer>
+
+</body>
+</html>
